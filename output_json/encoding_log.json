@@ -1,0 +1,226 @@
+[
+  {
+    "file": "2018-CN-Child-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2018-CN-Child-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2018-CN-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2018-CN-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2018-EN-Child-Fiction.csv",
+    "finalEncoding": "windows-1252"
+  },
+  {
+    "file": "2018-EN-Child-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2018-EN-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2018-EN-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2019-CN-Child-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2019-CN-Child-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2019-CN-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2019-CN-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2019-EN-Child-Fiction.csv",
+    "finalEncoding": "windows-1252"
+  },
+  {
+    "file": "2019-EN-Child-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2019-EN-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2019-EN-NonFiction.csv",
+    "finalEncoding": "windows-1252"
+  },
+  {
+    "file": "2020-CN-Child-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2020-CN-Child-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2020-CN-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2020-CN-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2020-EN-Child-Fiction.csv",
+    "finalEncoding": "windows-1252"
+  },
+  {
+    "file": "2020-EN-Child-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2020-EN-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2020-EN-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2021-CN-Child-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2021-CN-Child-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2021-CN-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2021-CN-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2021-EN-Child-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2021-EN-Child-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2021-EN-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2021-EN-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2022-CN-Child-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2022-CN-Child-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2022-CN-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2022-CN-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2022-EN-Child-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2022-EN-Child-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2022-EN-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2022-EN-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2023-CN-Child-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2023-CN-Child-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2023-CN-Fiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2023-CN-NonFiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2023-EN-Child-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2023-EN-Child-NonFiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2023-EN-Fiction.csv",
+    "finalEncoding": "ascii"
+  },
+  {
+    "file": "2023-EN-NonFiction.csv",
+    "finalEncoding": "big5-hkscs"
+  },
+  {
+    "file": "2024-CN-Child-Fiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2024-CN-Child-NonFiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2024-CN-Fiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2024-CN-NonFiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2024-EN-Child-Fiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2024-EN-Child-NonFiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2024-EN-Fiction.csv",
+    "finalEncoding": "utf-8"
+  },
+  {
+    "file": "2024-EN-NonFiction.csv",
+    "finalEncoding": "utf-8"
+  }
+]

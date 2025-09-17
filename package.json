@@ -1,0 +1,24 @@
+{
+  "name": "librarytop100",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && node server.js",
+    "dev": "concurrently \"npm run start:frontend\" \"npm run start:backend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "iconv-lite": "^0.7.0",
+    "jschardet": "^3.1.4"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
